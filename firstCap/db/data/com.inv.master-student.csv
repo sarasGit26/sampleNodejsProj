@@ -1,0 +1,11 @@
+ID,name,subject,class_ID,city,backlog,age,street,house_number
+student-5771130,name-5771130,subject-5771130,semester-25105647,city-5771130,true,42,backen steet,10
+student-5771131,name-5771131,subject-5771131,semester-25105647,city-5771131,false,83,pizza street,12
+student-5771132,name-5771132,subject-5771132,semester-25105647,city-5771132,true,90,vanilla street,111
+student-5771133,name-5771133,subject-5771133,semester-25105647,city-5771133,false,66,gandhi street,120
+student-5771134,name-5771134,subject-5771134,semester-25105647,city-5771134,true,80,fire street, 222
+student-5771135,name-5771135,subject-5771135,semester-25105647,city-5771135,false,47,avenger street, 223
+student-5771136,name-5771136,subject-5771136,semester-25105647,city-5771136,true,77,DC street,334
+student-5771137,name-5771137,subject-5771137,semester-25105647,city-5771137,false,71,marvel street,444
+student-5771138,name-5771138,subject-5771138,semester-25105647,city-5771138,true,86,sagar street,15
+student-5771139,name-5771139,subject-5771139,semester-25105647,city-5771139,false,65,civil line street,20

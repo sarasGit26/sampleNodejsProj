@@ -1,0 +1,36 @@
+//Used for testing , get service document
+
+http://localhost:4004/odata/v4/myservice/
+
+### service metadata document -entities and their respective properties 
+
+http://localhost:4004/odata/v4/catalogService/$metadata
+
+### service metadata document -entities and their respective properties 
+
+http://localhost:4004/odata/v4/myservice/$metadata
+
+### using skit and top 
+
+http://localhost:4004/odata/v4/catalogService/semester?$skip=2&top=3
+
+
+### using filter 
+
+http://localhost:4004/odata/v4/catalogService/semester?$filter=contains(hod,'28084344')
+
+### filtering with operator
+
+http://localhost:4004/odata/v4/catalogService/semester?$filter=ID eq '28084350'
+
+### total record count
+
+http://localhost:4004/odata/v4/catalogService/semester/$count
+
+### get the data with minimal data set 
+
+http://localhost:4004/odata/v4/catalogService/students?$select=ID,name
+
+### get data by a key 
+
+http://localhost:4004/odata/v4/catalogService/semester/25105647
